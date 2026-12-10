@@ -1,57 +1,53 @@
-{
- "cells": [
-  {
-   "cell_type": "code",
-   "execution_count": null,
-   "id": "6a9efc61-c599-492b-9b92-ea451dbbefc9",
-   "metadata": {},
-   "outputs": [],
-   "source": [
-    "#this program is a program for poultry farming nutrition growth#\n",
-    "a=int(input(\"the number of chicken:\"))\n",
-    "b=int(input(\"the number of training days:\"))\n",
-    "c=int(input(\"the number of corn daily consumption for each chicken base on gerams:\"))\n",
-    "s=int(input(\"the number of consentrate consumption for each chicken base on gerams:\"))\n",
-    "d=int(input(\"the price of corn base  kilo gerams:\"))\n",
-    "g=int(input(\"the price of consentre base kilo geramse:\"))     \n",
-    "e=(a*b*c*d)/1000+(a*b*c*g)/1000\n",
-    "f=e*0.7\n",
-    "h=e*0.3\n",
-    "print(e,\"is total cost\")\n",
-    "print(f,\"is total corn cost\")\n",
-    "print(h,\"is Cornsentrate cost\")\n",
-    "\n",
-    "      "
-   ]
-  },
-  {
-   "cell_type": "code",
-   "execution_count": null,
-   "id": "5f9e11d9-9a07-4a74-af09-e4de16adc8ee",
-   "metadata": {},
-   "outputs": [],
-   "source": []
-  }
- ],
- "metadata": {
-  "kernelspec": {
-   "display_name": "Python 3 (ipykernel)",
-   "language": "python",
-   "name": "python3"
-  },
-  "language_info": {
-   "codemirror_mode": {
-    "name": "ipython",
-    "version": 3
-   },
-   "file_extension": ".py",
-   "mimetype": "text/x-python",
-   "name": "python",
-   "nbconvert_exporter": "python",
-   "pygments_lexer": "ipython3",
-   "version": "3.13.9"
-  }
- },
- "nbformat": 4,
- "nbformat_minor": 5
-}
+
+# Poultry Farm Management System
+
+# 1. Farm information
+a = int(input("Enter number of chickens: "))
+b = int(input("Enter number of farming days: "))
+
+# 2. Daily feed consumption (grams per chicken)
+c = float(input("Enter daily corn consumption per chicken (grams): "))
+s = float(input("Enter daily concentrate consumption per chicken (grams): "))
+
+# 3. Feed prices (per kilogram)
+d = float(input("Enter corn price per kg: "))
+g = float(input("Enter concentrate price per kg: "))
+
+# 4. Calculate feed costs
+f = (a * b * c * d) / 1000
+h = (a * b * s * g) / 1000
+
+e = f + h
+
+# 5. Other farm costs
+w = int(input("Enter number of workers: "))
+p = float(input("Enter monthly salary per worker: "))
+u = float(input("Enter total utility cost: "))
+t = float(input("Enter other farm costs: "))
+
+z = w * p
+
+# 6. Revenue
+y = int(input("Enter number of chickens sold: "))
+q = float(input("Enter selling price per kg of chicken: "))
+r = float(input("Enter average weight of each chicken (kg): "))
+
+j = y * q * r
+
+# 7. Profit calculation
+total_cost = e + z + u + t
+profit = j - total_cost
+
+# 8. Display results
+print("\n===== POULTRY FARM REPORT =====")
+
+print("Total feed cost:", e)
+print("Total corn cost:", f)
+print("Total concentrate cost:", h)
+print("Workers salary cost:", z)
+print("Revenue:", j)
+print("Total costs:", total_cost)
+print("Net profit:", profit)
+
+    
+   
